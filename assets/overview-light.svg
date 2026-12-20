@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 272" role="img" aria-label="Overview: Engineering focus areas and top public repository languages">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#94A3B8" opacity="0.22" />
+    </pattern>
+    <linearGradient id="top-beam" gradientUnits="userSpaceOnUse" x1="24" y1="1" x2="480" y2="1">
+      <stop offset="0%" stop-color="#1F6E5C" stop-opacity="0" />
+      <stop offset="32%" stop-color="#1F6E5C" stop-opacity="0.72" />
+      <stop offset="70%" stop-color="#1F6E5C" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#1F6E5C" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="vdiv" gradientUnits="userSpaceOnUse" x1="550" y1="16" x2="550" y2="256">
+      <stop offset="0%" stop-color="#D8DEE4" stop-opacity="0.2" />
+      <stop offset="18%" stop-color="#D8DEE4" stop-opacity="0.95" />
+      <stop offset="82%" stop-color="#D8DEE4" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#D8DEE4" stop-opacity="0.2" />
+    </linearGradient>
+    <clipPath id="clip"><rect x="1" y="1" width="878" height="270" rx="9.5" /></clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="271" rx="10" fill="none" stroke="#D0D7DE" stroke-width="1" />
+  <g clip-path="url(#clip)">
+    <rect width="880" height="272" fill="url(#dots)" />
+    <rect x="24" y="0.5" width="456" height="1.6" fill="url(#top-beam)" />
+  </g>
+  <text x="24" y="29" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#1F6E5C">FOCUS</text>
+  <text x="572" y="29" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#1F6E5C">LANGUAGES</text>
+  <text x="856" y="29" text-anchor="end" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.1" fill="#8C959F">TOP 6 · PUBLIC</text>
+  <rect x="24" y="39" width="504" height="0.8" fill="#D8DEE4" opacity="0.85" />
+  <rect x="572" y="39" width="284" height="0.8" fill="#D8DEE4" opacity="0.85" />
+  <rect x="549.5" y="16" width="1" height="240" fill="url(#vdiv)" />
+  <g>
+    <rect x="24" y="54" width="24" height="17" rx="4" fill="#1F6E5C" fill-opacity="0.08" stroke="#1F6E5C" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="36" y="66" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#1F6E5C">01</text>
+    <text x="58" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1F2328">AI Platform &amp; Infra</text>
+    <text x="58" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#57606A">Distributed Training Platform &amp; System &amp; Framework</text>
+  </g>
+  <g>
+    <rect x="24" y="106" width="24" height="17" rx="4" fill="#1F6E5C" fill-opacity="0.08" stroke="#1F6E5C" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="36" y="118" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#1F6E5C">02</text>
+    <text x="58" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1F2328">Cloud Native</text>
+    <text x="58" y="137" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#57606A">Kubernetes &amp; SIGs, Container &amp; Sandbox, Observability, Controller &amp; Scheduler</text>
+  </g>
+  <g>
+    <rect x="24" y="158" width="24" height="17" rx="4" fill="#1F6E5C" fill-opacity="0.08" stroke="#1F6E5C" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="36" y="170" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#1F6E5C">03</text>
+    <text x="58" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1F2328">System Engineering</text>
+    <text x="58" y="189" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#57606A">Compute, Storage, Network, Distributed System</text>
+  </g>
+  <g>
+    <rect x="24" y="210" width="24" height="17" rx="4" fill="#1F6E5C" fill-opacity="0.08" stroke="#1F6E5C" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="36" y="222" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#1F6E5C">04</text>
+    <text x="58" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1F2328">Engineering Productivity</text>
+    <text x="58" y="241" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#57606A">DevOps, Full-Stack, AI-Assisted Engineering &amp; Agent Harness</text>
+  </g>
+  <circle cx="576" cy="74.5" r="3.6" fill="#f1e05a" />
+  <text x="588" y="78" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#1F2328">JavaScript</text>
+  <text x="716" y="78" text-anchor="end" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#8C959F">36.8%</text>
+  <circle cx="576" cy="104.5" r="3.6" fill="#00ADD8" />
+  <text x="588" y="108" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#1F2328">Go</text>
+  <text x="716" y="108" text-anchor="end" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#8C959F">24.0%</text>
+  <circle cx="576" cy="134.5" r="3.6" fill="#41b883" />
+  <text x="588" y="138" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#1F2328">Vue</text>
+  <text x="716" y="138" text-anchor="end" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#8C959F">20.6%</text>
+  <circle cx="576" cy="164.5" r="3.6" fill="#555555" />
+  <text x="588" y="168" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#1F2328">C</text>
+  <text x="716" y="168" text-anchor="end" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#8C959F">7.1%</text>
+  <circle cx="576" cy="194.5" r="3.6" fill="#3572A5" />
+  <text x="588" y="198" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#1F2328">Python</text>
+  <text x="716" y="198" text-anchor="end" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#8C959F">6.2%</text>
+  <circle cx="576" cy="224.5" r="3.6" fill="#f34b7d" />
+  <text x="588" y="228" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#1F2328">C++</text>
+  <text x="716" y="228" text-anchor="end" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#8C959F">5.2%</text>
+  <circle cx="794" cy="152" r="49" fill="none" stroke="#D8DEE4" stroke-width="12" opacity="0.3" />
+  <g>
+    <circle cx="794.0" cy="152.0" r="49.0" fill="none" stroke="#f1e05a" stroke-width="12" stroke-dasharray="110.99 307.88" stroke-dashoffset="-0.00" transform="rotate(-90 794.0 152.0)" />
+    <circle cx="794.0" cy="152.0" r="49.0" fill="none" stroke="#00ADD8" stroke-width="12" stroke-dasharray="71.43 307.88" stroke-dashoffset="-113.39" transform="rotate(-90 794.0 152.0)" />
+    <circle cx="794.0" cy="152.0" r="49.0" fill="none" stroke="#41b883" stroke-width="12" stroke-dasharray="61.03 307.88" stroke-dashoffset="-187.23" transform="rotate(-90 794.0 152.0)" />
+    <circle cx="794.0" cy="152.0" r="49.0" fill="none" stroke="#555555" stroke-width="12" stroke-dasharray="19.47 307.88" stroke-dashoffset="-250.66" transform="rotate(-90 794.0 152.0)" />
+    <circle cx="794.0" cy="152.0" r="49.0" fill="none" stroke="#3572A5" stroke-width="12" stroke-dasharray="16.79 307.88" stroke-dashoffset="-272.53" transform="rotate(-90 794.0 152.0)" />
+    <circle cx="794.0" cy="152.0" r="49.0" fill="none" stroke="#f34b7d" stroke-width="12" stroke-dasharray="13.75 307.88" stroke-dashoffset="-291.72" transform="rotate(-90 794.0 152.0)" />
+  </g>
+  <text x="794" y="149" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#1F2328">37%</text>
+  <text x="794" y="166" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#8C959F">JAVASCRIPT</text>
+</svg>

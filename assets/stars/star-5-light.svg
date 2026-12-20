@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 36" role="img" aria-label="Pluviobyte/claudeasy (87 stars)">
+  <defs>
+    <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="0" y1="35" x2="880" y2="35">
+      <stop offset="0%" stop-color="#EAECEF" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#EAECEF" stop-opacity="0.5" />
+    </linearGradient>
+  </defs>
+  <circle cx="8" cy="18" r="2.1" fill="#1F6E5C" opacity="0.85" />
+  <text x="22" y="21.5" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#57606A">12-14</text>
+  <text x="76" y="21.5" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12"><tspan fill="#8C959F" font-weight="400">Pluviobyte/</tspan><tspan fill="#1F2328" font-weight="600">claudeasy</tspan></text>
+  <text x="328" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#57606A">Claude 防封指南：开号、订阅、家宽 IP、环境配置、封号…</text>
+  <text x="872" y="21.5" text-anchor="end" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="500">
+    <tspan fill="#1F6E5C">★ </tspan><tspan fill="#57606A">87</tspan><tspan fill="#8C959F">  ↗</tspan>
+  </text>
+  <rect x="0" y="35" width="880" height="0.85" fill="url(#rule)" />
+</svg>

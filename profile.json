@@ -1,0 +1,33 @@
+{
+  "username": "wymli",
+  "feed_url": "https://wymli.github.io/index.xml",
+  "max_posts": 5,
+  "max_stars": 5,
+  "max_languages": 6,
+  "excluded_lang_repos": [
+    "wymli.github.io"
+  ],
+  "excluded_star_repos": [],
+  "focus": [
+    {
+      "index": "01",
+      "title": "AI Platform & Infra",
+      "items": "Distributed Training Platform & System & Framework"
+    },
+    {
+      "index": "02",
+      "title": "Cloud Native",
+      "items": "Kubernetes & SIGs, Container & Sandbox, Observability, Controller & Scheduler"
+    },
+    {
+      "index": "03",
+      "title": "System Engineering",
+      "items": "Compute, Storage, Network, Distributed System"
+    },
+    {
+      "index": "04",
+      "title": "Engineering Productivity",
+      "items": "DevOps, Full-Stack, AI-Assisted Engineering & Agent Harness"
+    }
+  ]
+}
