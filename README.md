@@ -68,39 +68,39 @@ Technical notes on AI platform &amp; infra, cloud-native architecture, and syste
 
 <!-- RECENT-STARS:START -->
 <p>
-  <a href="https://github.com/huangkaoya/ts-redalert2">
+  <a href="https://github.com/the-shop/mitnc">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/stars/star-1-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/stars/star-1-light.svg">
-      <img alt="huangkaoya/ts-redalert2 — 红色警戒2（红警2）开源网页版 RTS 引擎，支持遭遇战、录像和弹幕互动，尤里的复仇适配中。用 Vite 快速调试 Three.js 特效，面向大地图与万级单位场景优化。Open-source TypeScript RTS engine for Command &amp; Conquer: Red Alert 2 (RA2). Browser reimplementation with Three.js, WebGL and React. Yuri&#x27;s Revenge (YR) support is in development." src="./assets/stars/star-1-light.svg" width="100%">
+      <img alt="the-shop/mitnc — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC" src="./assets/stars/star-1-light.svg" width="100%">
+    </picture>
+  </a><br>
+  <a href="https://github.com/huangkaoya/ts-redalert2">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stars/star-2-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stars/star-2-light.svg">
+      <img alt="huangkaoya/ts-redalert2 — 红色警戒2（红警2）开源网页版 RTS 引擎，支持遭遇战、录像和弹幕互动，尤里的复仇适配中。用 Vite 快速调试 Three.js 特效，面向大地图与万级单位场景优化。Open-source TypeScript RTS engine for Command &amp; Conquer: Red Alert 2 (RA2). Browser reimplementation with Three.js, WebGL and React. Yuri&#x27;s Revenge (YR) support is in development." src="./assets/stars/star-2-light.svg" width="100%">
     </picture>
   </a><br>
   <a href="https://github.com/walidboulanouar/freefall">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/stars/star-2-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/stars/star-2-light.svg">
-      <img alt="walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model." src="./assets/stars/star-2-light.svg" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stars/star-3-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stars/star-3-light.svg">
+      <img alt="walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model." src="./assets/stars/star-3-light.svg" width="100%">
     </picture>
   </a><br>
   <a href="https://github.com/horizon-rust/horizon">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/stars/star-3-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/stars/star-3-light.svg">
-      <img alt="horizon-rust/horizon — Minecraft 26.3 rewritten in Rust." src="./assets/stars/star-3-light.svg" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stars/star-4-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stars/star-4-light.svg">
+      <img alt="horizon-rust/horizon — Minecraft 26.3 rewritten in Rust." src="./assets/stars/star-4-light.svg" width="100%">
     </picture>
   </a><br>
   <a href="https://github.com/dofastted/vm2api">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/stars/star-4-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/stars/star-4-light.svg">
-      <img alt="dofastted/vm2api — vm2api 使用虚拟机完全拟真方案的订阅转api" src="./assets/stars/star-4-light.svg" width="100%">
-    </picture>
-  </a><br>
-  <a href="https://github.com/Virtual-Browser/VirtualBrowser">
-    <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/stars/star-5-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/stars/star-5-light.svg">
-      <img alt="Virtual-Browser/VirtualBrowser — Free anti fingerprint browser, 指纹浏览器, 隐私浏览器, 防识别浏览器, 反识别浏览器, 防关联浏览器, 免费的web3空投专用指纹浏览器 https://virtualbrowser.cc/?src=github" src="./assets/stars/star-5-light.svg" width="100%">
+      <img alt="dofastted/vm2api — vm2api 使用虚拟机完全拟真方案的订阅转api" src="./assets/stars/star-5-light.svg" width="100%">
     </picture>
   </a>
 </p>
