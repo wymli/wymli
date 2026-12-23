@@ -93,7 +93,7 @@ Technical notes on AI platform &amp; infra, cloud-native architecture, and syste
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/stars/star-4-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/stars/star-4-light.svg">
-      <img alt="horizon-rust/horizon — Minecraft 26.3 rewritten in Rust." src="./assets/stars/star-4-light.svg" width="100%">
+      <img alt="horizon-rust/horizon — Minecraft 26.4 rewritten in Rust." src="./assets/stars/star-4-light.svg" width="100%">
     </picture>
   </a><br>
   <a href="https://github.com/dofastted/vm2api">
