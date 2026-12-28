@@ -72,7 +72,7 @@ Technical notes on AI platform &amp; infra, cloud-native architecture, and syste
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/stars/star-1-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/stars/star-1-light.svg">
-      <img alt="the-shop/mitnc — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC" src="./assets/stars/star-1-light.svg" width="100%">
+      <img alt="the-shop/mitnc — MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating" src="./assets/stars/star-1-light.svg" width="100%">
     </picture>
   </a><br>
   <a href="https://github.com/huangkaoya/ts-redalert2">
