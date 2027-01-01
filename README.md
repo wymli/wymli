@@ -72,7 +72,7 @@ Technical notes on AI platform &amp; infra, cloud-native architecture, and syste
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/stars/star-1-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/stars/star-1-light.svg">
-      <img alt="0x0funky/agent-sprite-forge — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser." src="./assets/stars/star-1-light.svg" width="100%">
+      <img alt="0x0funky/agent-sprite-forge — Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled." src="./assets/stars/star-1-light.svg" width="100%">
     </picture>
   </a><br>
   <a href="https://github.com/the-shop/mitnc">
